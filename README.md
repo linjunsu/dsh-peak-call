@@ -1,3 +1,5 @@
+<div align="right"><b>简体中文</b> | <a href="README.en.md">English</a></div>
+
 # dsh-peak-call
 
 **一份可移交的规格：怎么构造 DeepSeek V4 的 API 请求，才能让它跑在最强的那条轨迹上。**
