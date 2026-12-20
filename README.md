@@ -94,7 +94,7 @@ composition 对齐——这是本规格的机制依据。
 
 ## License
 
-MIT © linjunsu
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © linjunsu
 
 ---
 

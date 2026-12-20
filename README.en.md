@@ -109,7 +109,7 @@ composition used during RL training. That is the mechanistic basis for this spec
 
 ## License
 
-MIT © linjunsu
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © linjunsu
 
 ---
 
